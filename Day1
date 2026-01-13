@@ -1,0 +1,20 @@
+package com.example.demo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class hello {
+    @GetMapping("/")
+    public String greet1() {
+        return "This is Route 1";
+    }
+    @GetMapping("/about")
+    public String greet2() {
+        return "This is Route 2";
+    }
+    @GetMapping("/routes")
+    public String greet3() {
+        return "This is Route 3";
+    }
+}
